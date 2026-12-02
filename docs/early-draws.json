@@ -1,23 +1,34 @@
 {
   "schemaVersion": 1,
-  "issuedAt": "2026-12-01T09:49:45+08:00",
+  "issuedAt": "2026-12-02T18:44:06+08:00",
   "purpose": "PRELIMINARY_DISPLAY_ONLY",
   "games": {
     "539": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "numbers": [
-        15,
-        29,
-        31,
-        32,
-        36
+        12,
+        13,
+        16,
+        28,
+        35
       ],
       "special": null,
-      "source": "our-lotto",
-      "upstreamSource": "official",
-      "verified": false,
-      "period": "115000289",
-      "sourceUrl": "https://api.taiwanlottery.com/TLCAPIWeB/Lottery/Daily539Result?period&month=2026-11&pageNum=1&pageSize=100"
+      "source": "pilio",
+      "verified": false
+    },
+    "lotto649": {
+      "date": "2026-12-01",
+      "numbers": [
+        8,
+        27,
+        32,
+        35,
+        40,
+        42
+      ],
+      "special": 26,
+      "source": "pilio",
+      "verified": false
     },
     "power": {
       "date": "2026-11-30",
@@ -30,40 +41,31 @@
         37
       ],
       "special": 1,
-      "source": "our-lotto",
-      "upstreamSource": "official",
-      "verified": false,
-      "period": "115000096",
-      "sourceUrl": "https://api.taiwanlottery.com/TLCAPIWeB/Lottery/SuperLotto638Result?period&month=2026-11&pageNum=1&pageSize=100"
+      "source": "pilio",
+      "verified": false
     },
     "3star": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "numbers": [
-        7,
-        7,
-        8
+        0,
+        9,
+        5
       ],
       "special": null,
-      "source": "our-lotto",
-      "upstreamSource": "official",
-      "verified": false,
-      "period": "115000289",
-      "sourceUrl": "https://api.taiwanlottery.com/TLCAPIWeB/Lottery/3DResult?period&month=2026-11&pageNum=1&pageSize=100"
+      "source": "pilio",
+      "verified": false
     },
     "4star": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "numbers": [
-        5,
-        6,
-        8,
-        6
+        9,
+        4,
+        7,
+        2
       ],
       "special": null,
-      "source": "our-lotto",
-      "upstreamSource": "official",
-      "verified": false,
-      "period": "115000289",
-      "sourceUrl": "https://api.taiwanlottery.com/TLCAPIWeB/Lottery/4DResult?period&month=2026-11&pageNum=1&pageSize=100"
+      "source": "pilio",
+      "verified": false
     }
   }
 }
