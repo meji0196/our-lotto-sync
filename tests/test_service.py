@@ -24,7 +24,7 @@ class ServiceTests(unittest.TestCase):
 
     def test_auto_approval_file_is_valid(self):
         auto = load_auto_config(ROOT / 'state' / 'auto-approved.json')
-        self.assertEqual(len(auto['lotto649']), 13)
+        self.assertEqual(len(auto['lotto649']), 14)
         self.assertIn('2027-02-01', auto['lotto649'])
         self.assertIn('2027-02-20', auto['lotto649'])
         self.assertEqual(validate_promotions(ROOT / 'config' / 'approved-promotions.json'), [])
