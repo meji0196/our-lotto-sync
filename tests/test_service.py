@@ -23,7 +23,10 @@ class ServiceTests(unittest.TestCase):
         self.assertEqual(len(cfg['power']['addedDates']), 0)
 
     def test_auto_approval_file_is_valid(self):
-        self.assertEqual(load_auto_config(ROOT / 'state' / 'auto-approved.json')['lotto649'], set())
+        auto = load_auto_config(ROOT / 'state' / 'auto-approved.json')
+        self.assertEqual(len(auto['lotto649']), 13)
+        self.assertIn('2027-02-01', auto['lotto649'])
+        self.assertIn('2027-02-20', auto['lotto649'])
         self.assertEqual(validate_promotions(ROOT / 'config' / 'approved-promotions.json'), [])
 
     def test_notice_discovery_filters_unrelated_and_wrong_hosts(self):
@@ -82,7 +85,11 @@ class ServiceTests(unittest.TestCase):
         data = json.loads((ROOT / 'docs' / 'aoer-schedule.json').read_text(encoding='utf-8'))
         self.assertEqual(data['schemaVersion'], 1)
         self.assertEqual(set(data['games']), set(BASE_WEEKDAYS))
-        self.assertEqual(len(data['games']['lotto649']['addedDates']), 14)
+        manual = load_approved_config(ROOT / 'config' / 'approved-calendar.json')
+        auto = load_auto_config(ROOT / 'state' / 'auto-approved.json')
+        for game in BASE_WEEKDAYS:
+            self.assertEqual(data['games'][game]['addedDates'], sorted(manual[game]['addedDates'] | auto[game]))
+            self.assertEqual(data['games'][game]['cancelledDates'], sorted(manual[game]['cancelledDates']))
         self.assertTrue(data['issuedAt'].endswith('Z'))
         for game, cfg in data['games'].items():
             for iso in cfg['addedDates'] + cfg['cancelledDates']:
