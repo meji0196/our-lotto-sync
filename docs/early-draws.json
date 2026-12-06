@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "issuedAt": "2026-12-06T04:21:01+08:00",
+  "issuedAt": "2026-12-07T04:22:09+08:00",
   "purpose": "PRELIMINARY_DISPLAY_ONLY",
   "games": {
     "539": {
@@ -13,20 +13,6 @@
         39
       ],
       "special": null,
-      "source": "pilio",
-      "verified": false
-    },
-    "lotto649": {
-      "date": "2026-12-04",
-      "numbers": [
-        13,
-        18,
-        27,
-        28,
-        35,
-        42
-      ],
-      "special": 44,
       "source": "pilio",
       "verified": false
     },
