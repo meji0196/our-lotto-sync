@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "issuedAt": "2026-12-12T13:45:52+08:00",
+  "issuedAt": "2026-12-13T12:18:20+08:00",
   "purpose": "PRELIMINARY_DISPLAY_ONLY",
   "games": {
     "539": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "numbers": [
-        28,
-        29,
-        31,
-        36,
-        37
+        12,
+        16,
+        30,
+        32,
+        33
       ],
       "special": null,
       "source": "pilio",
@@ -30,38 +30,24 @@
       "source": "pilio",
       "verified": false
     },
-    "power": {
-      "date": "2026-12-10",
-      "numbers": [
-        7,
-        15,
-        18,
-        19,
-        20,
-        25
-      ],
-      "special": 3,
-      "source": "pilio",
-      "verified": false
-    },
     "3star": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "numbers": [
-        5,
-        6,
-        3
+        0,
+        3,
+        8
       ],
       "special": null,
       "source": "pilio",
       "verified": false
     },
     "4star": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "numbers": [
-        2,
-        1,
-        8,
-        4
+        9,
+        9,
+        9,
+        7
       ],
       "special": null,
       "source": "pilio",
