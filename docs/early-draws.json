@@ -1,18 +1,32 @@
 {
   "schemaVersion": 1,
-  "issuedAt": "2026-12-25T02:39:30+08:00",
+  "issuedAt": "2026-12-26T02:39:40+08:00",
   "purpose": "PRELIMINARY_DISPLAY_ONLY",
   "games": {
     "539": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        7,
-        14,
-        15,
-        16,
-        26
+        4,
+        6,
+        19,
+        34,
+        36
       ],
       "special": null,
+      "source": "pilio",
+      "verified": false
+    },
+    "lotto649": {
+      "date": "2026-12-25",
+      "numbers": [
+        7,
+        9,
+        13,
+        20,
+        32,
+        43
+      ],
+      "special": 37,
       "source": "pilio",
       "verified": false
     },
@@ -31,23 +45,23 @@
       "verified": false
     },
     "3star": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        5,
-        3,
-        6
+        2,
+        4,
+        3
       ],
       "special": null,
       "source": "pilio",
       "verified": false
     },
     "4star": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        2,
-        2,
-        8,
-        0
+        0,
+        4,
+        7,
+        7
       ],
       "special": null,
       "source": "pilio",
